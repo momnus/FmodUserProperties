@@ -1,0 +1,8 @@
+{
+  "rules": [
+    { "path_prefix": "event:/Music/",    "required": { "bpm": "number", "beats_per_bar": "number", "title": "string" } },
+    { "path_prefix": "event:/VO/",       "required": { "unit_id": "number", "voice_group": "string", "voice_prefix": "string" } },
+    { "path_prefix": "event:/Ambience/", "required": { "occ_rays": "number" } }
+  ],
+  "forbidden_values": { "status": ["placeholder", "wip"] }
+}

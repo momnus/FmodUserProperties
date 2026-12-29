@@ -1,0 +1,23 @@
+# Unreal
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.pdb
+Demo/Unreal/Plugins/
+Demo/Unreal/Content/FMOD/
+
+# Unity
+Library/
+Temp/
+Logs/
+UserSettings/
+
+# FMOD Studio
+.cache/
+.unsaved/
+.user/
+Demo/FmodProject/Build/
+
+__pycache__/
+*.pyc

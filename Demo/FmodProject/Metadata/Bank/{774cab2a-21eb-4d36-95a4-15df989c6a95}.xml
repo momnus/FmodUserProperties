@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Bank" id="{774cab2a-21eb-4d36-95a4-15df989c6a95}">
+		<property name="name">
+			<value>VO</value>
+		</property>
+		<relationship name="folder">
+			<destination>{81b52497-4715-450e-ad5d-c123a6815f42}</destination>
+		</relationship>
+		<relationship name="audioTable">
+			<destination>{36c1bc1b-c747-4660-8687-24a815ee7722}</destination>
+		</relationship>
+	</object>
+	<object class="AudioTable" id="{36c1bc1b-c747-4660-8687-24a815ee7722}">
+		<property name="name">
+			<value>VoiceTable</value>
+		</property>
+		<property name="sourceDirectory">
+			<value>VoiceTable</value>
+		</property>
+	</object>
+</objects>

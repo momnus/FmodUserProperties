@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{1a677353-f417-4395-941a-dd0f20cc82ba}">
+		<property name="assetPath">
+			<value>music_slow_dawn.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>8.0</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{224975f9-286c-45e4-9223-a0e4b86af38a}</destination>
+		</relationship>
+	</object>
+</objects>

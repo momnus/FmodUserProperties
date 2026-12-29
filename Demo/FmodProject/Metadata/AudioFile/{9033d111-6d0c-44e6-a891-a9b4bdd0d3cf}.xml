@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{9033d111-6d0c-44e6-a891-a9b4bdd0d3cf}">
+		<property name="assetPath">
+			<value>amb_generator.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>4.0</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{224975f9-286c-45e4-9223-a0e4b86af38a}</destination>
+		</relationship>
+	</object>
+</objects>

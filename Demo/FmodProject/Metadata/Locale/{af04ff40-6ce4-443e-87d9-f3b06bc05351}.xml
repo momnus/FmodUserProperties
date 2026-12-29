@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Locale" id="{af04ff40-6ce4-443e-87d9-f3b06bc05351}">
+		<property name="name">
+			<value>German</value>
+		</property>
+		<property name="localeCode">
+			<value>DE</value>
+		</property>
+	</object>
+</objects>
