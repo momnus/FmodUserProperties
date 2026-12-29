@@ -60,7 +60,13 @@ User Properties - пары «имя - значение» (число или ст
 
 ## Как запустить демо
 
-В архиве лежат готовые банки с английской озвучкой: `Demo/Banks/Desktop/`. FMOD Studio для запуска демо не нужна,
+Архивов три; каждый распаковывается в одну и ту же папку `UserProperties/`, их можно сложить вместе:
+
+- `FMOD-UserProperties-Unity.zip` - `Unity/`, `Demo/Unity/`, готовые банки, `Studio/`, `Tools/`;
+- `FMOD-UserProperties-Unreal.zip` - `Unreal/`, `Demo/Unreal/`, готовые банки, `Studio/`, `Tools/`;
+- `FMOD-UserProperties-StudioProject.zip` - `Demo/FmodProject/` со звуками и `Demo/AudioSource/`. Нужен, только чтобы менять свойства и пересобирать банки.
+
+В архивах для движков лежат готовые банки с английской озвучкой: `Demo/Banks/Desktop/`. FMOD Studio для запуска демо не нужна,
 она понадобится, только если захотите менять свойства и пересобирать банки.
 
 ### Unreal Engine 5.5
@@ -94,7 +100,7 @@ FMOD for Unreal 2.03 или 2.04 под UE 5.5 (fmod.com -> Download -> FMOD for
 
 1. Создайте 3D-проект из любого шаблона (проверено на Universal 3D, он в Unity Hub по умолчанию) и импортируйте FMOD for Unity.
 2. В мастере настройки FMOD выберите Single Platform Build и укажите папку `Demo/Banks/Desktop` из архива.
-   Если хотите менять свойства - выберите FMOD Studio Project, укажите `Demo/FmodProject/UserPropsDemo.fspro` и соберите банки в FMOD Studio.
+   Если хотите менять свойства - выберите FMOD Studio Project, укажите `Demo/FmodProject/UserPropsDemo.fspro` (архив StudioProject) и соберите банки в FMOD Studio.
 3. Создайте папку `Assets/UserPropsDemo`. Скопируйте в неё папку `Unity` из архива под именем `Scripts`,
    а папку `Demo/Unity` под именем `Demo`. Должно получиться `Assets/UserPropsDemo/Scripts/FmodUserProps.cs`
    и `Assets/UserPropsDemo/Demo/DemoDirector.cs`.

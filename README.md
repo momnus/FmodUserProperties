@@ -59,7 +59,13 @@ the schema is violated.
 
 ## Running the demo
 
-The archive ships prebuilt banks with English voice lines: `Demo/Banks/Desktop/`. You do not need FMOD Studio to run the demo,
+There are three archives; each unpacks into the same `UserProperties/` folder, so they can be merged:
+
+- `FMOD-UserProperties-Unity.zip` - `Unity/`, `Demo/Unity/`, prebuilt banks, `Studio/`, `Tools/`;
+- `FMOD-UserProperties-Unreal.zip` - `Unreal/`, `Demo/Unreal/`, prebuilt banks, `Studio/`, `Tools/`;
+- `FMOD-UserProperties-StudioProject.zip` - `Demo/FmodProject/` with its audio and `Demo/AudioSource/`. Only needed to change properties and rebuild the banks.
+
+The engine archives ship prebuilt banks with English voice lines: `Demo/Banks/Desktop/`. You do not need FMOD Studio to run the demo,
 only to change properties and rebuild the banks.
 
 ### Unreal Engine 5.5
@@ -92,7 +98,7 @@ You need: Unity 6 (tested on 6000.0.61f1) and FMOD for Unity 2.03 (Asset Store o
 
 1. Create a 3D project from any template (tested on Universal 3D, the Unity Hub default) and import FMOD for Unity.
 2. In the FMOD setup wizard choose Single Platform Build and point it at `Demo/Banks/Desktop` from the archive.
-   To change properties, choose FMOD Studio Project instead, point it at `Demo/FmodProject/UserPropsDemo.fspro` and build the banks in FMOD Studio.
+   To change properties, choose FMOD Studio Project instead, point it at `Demo/FmodProject/UserPropsDemo.fspro` (the StudioProject archive) and build the banks in FMOD Studio.
 3. Create the folder `Assets/UserPropsDemo`. Copy the `Unity` folder from the archive into it as `Scripts`
    and the `Demo/Unity` folder as `Demo`. You should end up with `Assets/UserPropsDemo/Scripts/FmodUserProps.cs`
    and `Assets/UserPropsDemo/Demo/DemoDirector.cs`.
